@@ -75,6 +75,18 @@ The [CLI session commands](https://github.com/perplexityai/perplexity/blob/main/
 
 Run the synthetic tests without a live account: `python -B -m unittest discover -s tests -v`.
 
+## Development and handoff
+
+Starting a new agent session? Copy the [handoff prompt](docs/HANDOFF-PROMPT.md). It works without a prior chat and defaults to read-only checks when no task is supplied.
+
+| I want to… | Start here |
+| --- | --- |
+| Resume work | [Agent rules](AGENTS.md) · [Handoff state](docs/HANDOFF.md) |
+| Understand counts and JSON | [Architecture](docs/ARCHITECTURE.md) |
+| Propose a change | [Contributing](CONTRIBUTING.md) · [Roadmap](docs/ROADMAP.md) |
+| Report sensitive issues | [Security and privacy](SECURITY.md) |
+| Review or publish a version | [Changelog](CHANGELOG.md) · [Release checklist](docs/RELEASING.md) |
+
 ## License
 
 [MIT](LICENSE) © 2027 drunkingcloud.

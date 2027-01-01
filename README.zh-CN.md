@@ -75,6 +75,18 @@ python -m zipfile -c context-meter.zip context-meter
 
 运行 `python -B -m unittest discover -s tests -v`。测试使用合成数据，无需登录真实账号。
 
+## 开发与交接
+
+换到新会话时，复制[接手提示词](docs/HANDOFF-PROMPT.md)即可，无需旧聊天记录。未追加任务时，Agent 默认只核验项目状态、运行基础测试并提出建议。
+
+| 目标 | 文档入口 |
+| --- | --- |
+| 接续开发 | [Agent 工作规则](AGENTS.md) · [交接状态](docs/HANDOFF.md) |
+| 核对统计口径和 JSON 字段 | [架构与数据流](docs/ARCHITECTURE.md) |
+| 提交改动 | [贡献指南](CONTRIBUTING.md) · [候选路线图](docs/ROADMAP.md) |
+| 报告敏感问题 | [安全与隐私](SECURITY.md) |
+| 查看或发布版本 | [更新记录](CHANGELOG.md) · [发布清单](docs/RELEASING.md) |
+
 ## 许可证
 
 [MIT](LICENSE) © 2027 drunkingcloud。
