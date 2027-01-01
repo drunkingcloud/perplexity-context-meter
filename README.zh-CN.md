@@ -1,5 +1,10 @@
 # Perplexity Context Meter
 
+[![Tests](https://github.com/drunkingcloud/perplexity-context-meter/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/drunkingcloud/perplexity-context-meter/actions/workflows/tests.yml)
+[![Release](https://img.shields.io/github/v/release/drunkingcloud/perplexity-context-meter)](https://github.com/drunkingcloud/perplexity-context-meter/releases/latest)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB)](https://www.python.org/downloads/)
+[![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 [English](README.md) | 简体中文
 
 无需安装插件，用一条 Python 命令就能查看 Perplexity Computer 会话中，用户输入、正式回复、过程说明和工具详情各占多少 Token。也可以选装个人 Skill，让 AI 根据统计结果和任务进度判断是否值得换会话。
@@ -50,7 +55,7 @@ detail        11,760 tokens   49.0%  (18 items)
 
 ## 可选：安装个人 Skill
 
-在仓库根目录打包 [Skill](context-meter/SKILL.md) 和内置脚本：
+从[最新版本](https://github.com/drunkingcloud/perplexity-context-meter/releases/latest)下载 `context-meter.zip`，或在仓库根目录打包 [Skill](context-meter/SKILL.md) 和内置脚本：
 
 ```powershell
 python -m zipfile -c context-meter.zip context-meter
@@ -69,3 +74,7 @@ python -m zipfile -c context-meter.zip context-meter
 ## 测试
 
 运行 `python -B -m unittest discover -s tests -v`。测试使用合成数据，无需登录真实账号。
+
+## 许可证
+
+[MIT](LICENSE) © 2027 drunkingcloud。

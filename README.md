@@ -1,5 +1,10 @@
 # Perplexity Context Meter
 
+[![Tests](https://github.com/drunkingcloud/perplexity-context-meter/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/drunkingcloud/perplexity-context-meter/actions/workflows/tests.yml)
+[![Release](https://img.shields.io/github/v/release/drunkingcloud/perplexity-context-meter)](https://github.com/drunkingcloud/perplexity-context-meter/releases/latest)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB)](https://www.python.org/downloads/)
+[![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 English | [简体中文](README.zh-CN.md)
 
 Count tokens in an exported Perplexity Computer conversation without installing a plugin. Run one Python command to see how much text came from your prompts, answers, progress notes and tool steps. An optional personal Skill can help you decide whether to start a fresh session.
@@ -50,7 +55,7 @@ Here, tool details account for nearly half the exported tokens. If you are troub
 
 ## Optional personal Skill
 
-From the repository root, package the [Skill](context-meter/SKILL.md) and its bundled script:
+Download `context-meter.zip` from the [latest release](https://github.com/drunkingcloud/perplexity-context-meter/releases/latest), or package the [Skill](context-meter/SKILL.md) and its bundled script from the repository root:
 
 ```powershell
 python -m zipfile -c context-meter.zip context-meter
@@ -69,3 +74,7 @@ The [CLI session commands](https://github.com/perplexityai/perplexity/blob/main/
 ## Tests
 
 Run the synthetic tests without a live account: `python -B -m unittest discover -s tests -v`.
+
+## License
+
+[MIT](LICENSE) © 2027 drunkingcloud.
